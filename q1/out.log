@@ -1,0 +1,22 @@
+nohup: ignoring input
+Loaded 17139 tokens, split into 343 pseudo-sentences
+Processed tokens into vocab. Vocab size: 2205
+\n--- Running Config: bow_d100_w8_n5 ---
+Training Custom BOW: d=100, ctx=8
+Epoch 1/12 -> Loss: 7.0846
+Epoch 2/12 -> Loss: 6.0550
+Epoch 4/12 -> Loss: 5.8760
+Epoch 6/12 -> Loss: 5.5751
+Epoch 8/12 -> Loss: 5.1842
+Epoch 10/12 -> Loss: 4.8098
+Epoch 12/12 -> Loss: 4.4750
+\n--- Running Config: sg_d200_w8_n5 ---
+Training Custom SkipGram: d=200, ctx=8, neg=5
+Epoch 1/12 -> Loss: 2.5766
+Epoch 2/12 -> Loss: 2.1421
+Epoch 4/12 -> Loss: 1.9150
+Epoch 6/12 -> Loss: 1.8511
+Epoch 8/12 -> Loss: 1.8238
+Epoch 10/12 -> Loss: 1.8112
+Epoch 12/12 -> Loss: 1.8023
+All configured models trained internally and saved.

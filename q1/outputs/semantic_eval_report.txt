@@ -1,0 +1,66 @@
+
+Evaluating Model: bow_d100_w5_n5.json (bow)
+Top 5 neighbors for 'research':
+  1. proposal (0.642)
+  2. representative (0.625)
+  3. committeecoordinator (0.623)
+  4. retirementresignation (0.617)
+  5. presentation (0.591)
+Top 5 neighbors for 'student':
+  1. enhance (0.720)
+  2. carry (0.672)
+  3. enabling (0.671)
+  4. outcomplete (0.671)
+  5. professional (0.659)
+Top 5 neighbors for 'phd':
+  1. relaxation (0.786)
+  2. mtech (0.752)
+  3. parttimeexternal (0.741)
+  4. – (0.740)
+  5. acceptable (0.703)
+Top 5 neighbors for 'examination':
+  1. comprehensive (0.768)
+  2. wise (0.728)
+  3. slot (0.718)
+  4. perform (0.696)
+  5. parentguardian (0.650)
+
+Analogy Testing:
+[btech - ug + pg] => linked(0.63), crmtech(0.61), masters’(0.59)
+[research - faculty + student] => representative(0.54), out(0.47), caretaker(0.47)
+[may - summer + winter] => school(0.60), cohort(0.59), grad(0.57)
+[semester - academic + institute] => officer(0.67), intent(0.63), adddrop(0.62)
+[ug - admission + fellowship] => discontinuation(0.55), withdrawing(0.54), commence(0.53)
+
+Evaluating Model: sg_d200_w5_n5.json (sg)
+Top 5 neighbors for 'research':
+  1. center (0.549)
+  2. aiot (0.538)
+  3. primary (0.522)
+  4. proposal (0.520)
+  5. crf (0.519)
+Top 5 neighbors for 'student':
+  1. outcomplete (0.445)
+  2. even (0.444)
+  3. hold (0.434)
+  4. enabling (0.422)
+  5. requesting (0.422)
+Top 5 neighbors for 'phd':
+  1. philosophy (0.498)
+  2. shortlisted (0.491)
+  3. relaxation (0.472)
+  4. exit (0.447)
+  5. mtechmtechphd (0.447)
+Top 5 neighbors for 'examination':
+  1. comprehensive (0.563)
+  2. wise (0.517)
+  3. makeup (0.485)
+  4. slot (0.457)
+  5. perform (0.453)
+
+Analogy Testing:
+[btech - ug + pg] => reservation(0.43), pc(0.41), pe(0.41)
+[research - faculty + student] => becoming(0.45), representative(0.44), hold(0.43)
+[may - summer + winter] => cohort(0.45), school(0.43), grad(0.41)
+[semester - academic + institute] => awaiting(0.34), he(0.32), finalized(0.30)
+[ug - admission + fellowship] => theoption(0.41), commence(0.40), enhanced(0.38)
